@@ -1,0 +1,154 @@
+:root {
+    --primary: #00ffcc; 
+    --bg-deep: #0a0a0a;
+    --bg-surface: #141414;
+    --text-white: #ffffff;
+    --text-gray: #a0a0a0;
+    --border-color: #222;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-deep);
+    color: var(--text-white);
+    font-family: 'Courier New', Courier, monospace; 
+    line-height: 1.5;
+}
+
+html { scroll-behavior: smooth; }
+
+
+.top-nav {
+    border-bottom: 2px solid var(--primary);
+    background: var(--bg-deep);
+    padding: 1rem 0;
+}
+
+.header-container {
+    width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span { color: var(--primary); }
+
+nav a {
+    color: var(--text-gray);
+    text-decoration: none;
+    margin-left: 2rem;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+nav a:hover { color: var(--primary); }
+
+
+.hero-section {
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://via.placeholder.com/1920x400');
+    background-size: cover;
+}
+
+.hero-box { text-align: center; }
+
+.hero-box h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.line-decorator {
+    width: 80px;
+    height: 4px;
+    background: var(--primary);
+    margin: 20px auto;
+}
+
+
+.content-wrapper {
+    width: 1100px;
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+.materias-container {
+    display: flex; 
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.materia-card {
+    flex: 1; 
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.materia-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-10px);
+}
+
+.card-num {
+    color: var(--primary);
+    font-size: 0.8rem;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.contact-box {
+    width: 600px;
+    margin: 0 auto 80px;
+    background: var(--bg-surface);
+    padding: 40px;
+    border: 1px dashed var(--primary);
+}
+
+form input, form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 12px;
+    background: #000;
+    border: 1px solid var(--border-color);
+    color: var(--primary);
+}
+
+.send-btn {
+    width: 100%;
+    padding: 15px;
+    background: var(--primary);
+    color: #000;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.bottom-footer {
+    padding: 40px 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.footer-content {
+    width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
